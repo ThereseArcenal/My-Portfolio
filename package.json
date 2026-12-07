@@ -1,4 +1,10 @@
 {
+  "name": "my-portfolio",
+  "private": true,
+  "scripts": {
+    "dev": "PORT=3000 .venv/bin/python app.py",
+    "start": "PORT=${PORT:-3000} .venv/bin/python app.py"
+  },
   "dependencies": {
     "flask": "^0.2.10"
   },
